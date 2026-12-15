@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVR — игровые ПК, ноутбуки, наушники и периферия</title>
+  <meta name="description" content="Магазин SVR: собственные сборки игровых ПК со стресс-тестом 24 часа, ноутбуки ASUS, Apple и Dell, наушники и периферия. Шоурум в Москве.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к основному содержимому</a>
+  <header class="site-header" id="top">
+    <div class="site-header__inner container">
+      <a class="logo site-header__logo" href="index.html" aria-label="SVR — на главную">SVR</a>
+      <!-- Мобильное меню: Popover API, работает без JavaScript -->
+      <button class="site-header__menu-button" type="button" popovertarget="site-nav">
+        <svg class="site-header__menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Меню</span>
+      </button>
+      <nav class="site-nav site-header__nav" id="site-nav" popover aria-label="Основное меню">
+        <div class="site-nav__head">
+          <span class="site-nav__caption">Меню</span>
+          <button class="site-nav__close" type="button" popovertarget="site-nav" popovertargetaction="hide" aria-label="Закрыть меню"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+        </div>
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Оформить заявку</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+        <a class="site-nav__phone" href="tel:+74951234567"><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+7 (495) 123-45-67</a>
+      </nav>
+      <a class="site-header__phone" href="tel:+74951234567"><svg class="site-header__phone-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+7 (495) 123-45-67</a>
+      <a class="site-header__cart" href="cart.html"><svg class="site-header__cart-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.4 12.2a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 2-1.6L21 7H6"/></svg><span class="site-header__cart-text">Корзина</span><span class="site-header__cart-count" data-cart-count>0</span></a>
+    </div>
+  </header>
+
+  <main class="page-main" id="main" tabindex="-1">
+    <!-- Hero-блок -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__inner container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Собираем игровые ПК и&nbsp;24&nbsp;часа тестируем каждый</h1>
+          <p class="hero__lead">Сборки SVR, ноутбуки ASUS, Apple и Dell, наушники и&nbsp;периферия. Консультант подберёт конфигурацию под ваши игры и&nbsp;бюджет.</p>
+          <div class="hero__actions">
+            <a class="button button--primary button--large" href="catalog.html">Перейти в каталог</a>
+            <a class="button button--light button--large" href="product.html">Смотреть SVR Gamer</a>
+          </div>
+          <ul class="hero__facts">
+            <li class="hero__fact">Гарантия на сборки 3&nbsp;года</li>
+            <li class="hero__fact">Доставка по Москве на следующий день</li>
+            <li class="hero__fact">Trade-in старого железа</li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <!-- Art direction: на телефоне — горизонтальный кадр крупным планом, на планшете и десктопе — вертикальный -->
+          <picture>
+            <source media="(min-width: 768px)" type="image/webp" srcset="images/hero-480.webp 480w, images/hero-720.webp 720w, images/hero-960.webp 960w" sizes="(min-width: 1280px) 520px, 42vw">
+            <source media="(min-width: 768px)" srcset="images/hero-480.jpg 480w, images/hero-720.jpg 720w, images/hero-960.jpg 960w" sizes="(min-width: 1280px) 520px, 42vw">
+            <source type="image/webp" srcset="images/hero-mobile-480.webp 480w, images/hero-mobile-800.webp 800w, images/hero-mobile-1200.webp 1200w" sizes="100vw">
+            <img class="hero__image" src="images/hero-mobile-800.jpg" srcset="images/hero-mobile-480.jpg 480w, images/hero-mobile-800.jpg 800w, images/hero-mobile-1200.jpg 1200w" sizes="100vw"
+                 width="800" height="600" alt="Игровой ПК SVR Gamer: стеклянный корпус, вентиляторы светятся красным" fetchpriority="high">
+          </picture>
+          <aside class="spec-plate hero__plate" aria-labelledby="plate-title">
+            <h2 class="spec-plate__title" id="plate-title">SVR Gamer</h2>
+            <dl class="spec-plate__list">
+              <div class="spec-plate__row"><dt>Процессор</dt><dd>Core i7-9700K</dd></div>
+              <div class="spec-plate__row"><dt>Видеокарта</dt><dd>RTX 2070 SUPER</dd></div>
+              <div class="spec-plate__row"><dt>Память</dt><dd>32&nbsp;ГБ DDR4</dd></div>
+            </dl>
+            <p class="spec-plate__price">119&nbsp;990&nbsp;₽</p>
+            <a class="spec-plate__link" href="product.html">Подробнее о сборке</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Преимущества (якорь #advantages) -->
+    <section class="section section--tinted" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="advantages-title">Почему SVR</h2>
+          <p class="section__text">Мы не просто продаём железо: проверяем, настраиваем и&nbsp;отвечаем за сборку три года.</p>
+        </div>
+        <ul class="features">
+          <li class="features__item">
+            <svg class="features__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            <h3 class="features__title">Сутки под нагрузкой</h3>
+            <p class="features__text">Каждую сборку 24&nbsp;часа держим в стресс-тесте и прикладываем к заказу отчёт с температурами.</p>
+          </li>
+          <li class="features__item">
+            <svg class="features__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3 class="features__title">Гарантия 3 года на сборки</h3>
+            <p class="features__text">Если комплектующая выйдет из строя, заменим её в шоуруме за один визит.</p>
+          </li>
+          <li class="features__item">
+            <svg class="features__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 4h14v12H1z"/><path d="M15 9h4l3 3v4h-7"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+            <h3 class="features__title">Доставка по Москве за день</h3>
+            <p class="features__text">Привезём заказ на следующий день. ПК едут с транспортировочным вкладышем внутри корпуса.</p>
+          </li>
+          <li class="features__item">
+            <svg class="features__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+            <h3 class="features__title">Trade-in старого железа</h3>
+            <p class="features__text">Оценим вашу видеокарту или ноутбук и учтём стоимость в новой покупке.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Популярные товары (якорь #popular) -->
+    <section class="section" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 class="section__title" id="popular-title">Популярное</h2>
+          <a class="section__link" href="catalog.html">Весь каталог</a>
+        </div>
+        <div class="product-grid product-grid--four" data-popular-list></div>
+        <noscript><p class="catalog__noscript">Чтобы увидеть товары, включите JavaScript.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner container">
+      <div class="site-footer__brand">
+        <a class="logo logo--light" href="index.html" aria-label="SVR — на главную">SVR</a>
+        <p class="site-footer__text">Собираем игровые ПК, продаём ноутбуки, наушники и периферию. Каждую сборку перед выдачей тестируем сутки.</p>
+      </div>
+      <nav class="site-footer__col" aria-label="Страницы сайта">
+        <h2 class="site-footer__title">Страницы</h2>
+        <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Главная</a></li>
+            <li><a class="site-footer__link" href="catalog.html">Каталог</a></li>
+            <li><a class="site-footer__link" href="order.html">Оформить заявку</a></li>
+            <li><a class="site-footer__link" href="contacts.html">Контакты</a></li>
+            <li><a class="site-footer__link" href="cart.html">Корзина</a></li>
+        </ul>
+      </nav>
+      <nav class="site-footer__col" aria-label="Разделы главной страницы">
+        <h2 class="site-footer__title">На главной</h2>
+        <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html#advantages">Почему SVR</a></li>
+            <li><a class="site-footer__link" href="index.html#popular">Популярное</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__col">
+        <h2 class="site-footer__title">Связаться</h2>
+        <address class="site-footer__address">
+          <a class="site-footer__link" href="tel:+74951234567">+7 (495) 123-45-67</a><br>
+          <a class="site-footer__link" href="mailto:hello@svr-store.ru">hello@svr-store.ru</a><br>
+          Москва, ул. Электрозаводская, 21
+        </address>
+      </div>
+    </div>
+    <div class="site-footer__bottom container">
+      <p>© 2026 SVR. Учебный проект: Кирбитов А. Е., группа ЭФБО-04-25.</p>
+      <p>Фото: Unsplash, Wikimedia Commons, Flickr — авторы и лицензии указаны в README.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх"><svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 15-6-6-6 6"/></svg></a>
+
+  <script src="js/data.js?v=3"></script>
+  <script src="js/cart.js?v=3"></script>
+  <script src="js/catalog.js?v=3"></script>
+  <script src="js/modal.js?v=3"></script>
+  <script src="js/validation.js?v=3"></script>
+  <script src="js/main.js?v=3"></script>
+</body>
+</html>
